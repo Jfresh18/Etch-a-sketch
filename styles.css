@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.grid-piece {
+    border: 2px solid black;
+    height: 10px;
+    flex: 1;
+    height: 100%;
+}
+
+.grid-container {
+    height: 50vh;
+    width: 50vh;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.row {
+    width: 100%;
+    flex: 1;
+    display: flex;
+}
