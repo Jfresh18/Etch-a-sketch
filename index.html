@@ -3,12 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Etch a Sketch</title>
     <script src="etch-a-sketch.js" defer></script>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <button id="restart">NEW GRID</button>
+    <div class="main-setting">
+        <div id="color-buttons">
+            <ul class="button-list">
+                <li>
+                    <button id="black" class="color-mode-button">Switch To Black</button>
+                </li>
+                <li>
+                    <button id="color" class="color-mode-button">Switch To Color</button>
+                </li>
+            </ul>
+        </div>
     <div id="grid-container"></div>
+        <div id="opacity-buttons">
+            <ul class="button-list">
+                <li>
+                    <button id="solid" class="mode-button">Solid Mode</button>
+                </li>
+                <li>
+                    <button id="shading" class="mode-button">Shading Mode</button>
+                </li>
+            </ul>
+
+        </div>
+    </div>
 </body>
 </html>
